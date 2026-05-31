@@ -1,0 +1,63 @@
+{
+  "name": "neonendless",
+  "version": "1.0.0",
+  "description": "A 3-lane endless runner game with multiple worlds, characters, and cosmetics. Cross-platform (Android, iOS, Windows, macOS, Web) with 60-120 FPS gameplay.",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "webpack serve --mode development",
+    "build": "webpack --mode production",
+    "build:mobile": "npm run build && cordova build",
+    "build:web": "webpack --mode production",
+    "test": "jest",
+    "test:unit": "jest tests/unit",
+    "test:integration": "jest tests/integration",
+    "test:performance": "jest tests/performance",
+    "lint": "eslint src/**/*.ts",
+    "format": "prettier --write src/**/*.ts",
+    "type-check": "tsc --noEmit",
+    "analyze": "webpack-bundle-analyzer dist/stats.json",
+    "start:android": "cordova run android",
+    "start:ios": "cordova run ios",
+    "start:web": "npm run dev"
+  },
+  "keywords": [
+    "endless-runner",
+    "game",
+    "cross-platform",
+    "mobile",
+    "html5",
+    "webgl",
+    "pixi",
+    "responsive"
+  ],
+  "author": "Game Development Team",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/jest": "^29.5.0",
+    "@types/node": "^20.0.0",
+    "@typescript-eslint/eslint-plugin": "^6.0.0",
+    "@typescript-eslint/parser": "^6.0.0",
+    "eslint": "^8.40.0",
+    "jest": "^29.5.0",
+    "prettier": "^3.0.0",
+    "ts-jest": "^29.1.0",
+    "ts-loader": "^9.4.0",
+    "typescript": "^5.0.0",
+    "webpack": "^5.88.0",
+    "webpack-bundle-analyzer": "^4.9.0",
+    "webpack-cli": "^5.1.0",
+    "webpack-dev-server": "^4.15.0"
+  },
+  "dependencies": {
+    "pixi.js": "^8.0.0",
+    "gsap": "^3.12.0",
+    "uuid": "^9.0.0",
+    "firebase": "^10.0.0",
+    "rive-canvas": "^2.0.0",
+    "matter-js": "^2.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=9.0.0"
+  }
+}
